@@ -1,0 +1,100 @@
+.navbar {
+    background-color: #4a89ac; /* tu azul personalizado */
+}
+
+.navbar .nav-link,
+.navbar-brand span {
+    color: #f0f0f0;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #c0cddf; /* Amarillo cálido */
+}
+
+.navbar-toggler {
+    border-color: #f0f0f0;
+}
+
+/* Body */
+body {
+    background-color: #e9f0f7;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card */
+.card {
+    border: none;
+}
+
+/* Form controls */
+.form-control {
+    border-radius: 12px;
+    background-color: #f7f9fc;
+    border: 1px solid #ced4da;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+    background-color: #fff;
+    border-color: #3a6ea5;
+    box-shadow: 0 0 8px rgba(58, 110, 165, 0.4);
+    outline: none;
+}
+
+.is-valid {
+    border-color: #28a745 !important;
+}
+
+.is-invalid {
+    border-color: #dc3545 !important;
+}
+
+/* Labels */
+.form-label {
+    font-weight: 600;
+    color: #3a3a3a;
+}
+
+/* Botones */
+.btn-primary {
+    background-color: #4a89ac;
+    border: none;
+    border-radius: 12px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #2a5380;
+}
+
+/* Footer */
+.footer {
+    color: #f0f0f0; /* texto claro */
+    background-color: #4a89ac; /* azul */
+    padding: 15px 0;
+    text-align: center;
+    font-weight: 500;
+}
+
+.mb-0
+  
+  {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Imagen */
+img.rounded-4 {
+    border-radius: 1rem !important;
+}
+
+/* Responsive improvements */
+@media (max-width: 767.98px) {
+    .navbar-nav .nav-link {
+        padding: 0.5rem 1rem;
+    }
+}
