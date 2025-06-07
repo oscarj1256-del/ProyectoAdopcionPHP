@@ -37,14 +37,17 @@ body {
 }
 
 .footer {
-    position: static;
+    position: fixed;
     bottom: 0;
+    left: 0;
     width: 100%;
     background-color: #4f7ea8;
     color: white;
     text-align: center;
     padding: 10px 0;
+    z-index: 1030; /* para que quede encima de otros elementos */
 }
+
 
 .text-center {
     margin: 20px;
@@ -94,6 +97,13 @@ footer {
     font-size: 1.4rem;
 }
 
+.card-comment {
+  width: 100%;        /* Que ocupe todo el ancho de su columna */
+  min-height: 180px;  /* Altura fija para que sean rectangulares */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centrar verticalmente el contenido */
+}
 
 
 
