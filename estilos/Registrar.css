@@ -1,0 +1,132 @@
+/* Fuente base */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #c0d9f0;
+}
+/* ENCABEZADO con logo */
+.encabezado {
+  background-color:  #4f7ea8;
+  padding: 10px 0;
+  text-align: center;
+}
+.logo {
+  height: 60px;
+}
+
+/* CONTENEDOR principal */
+.registro-container {
+ flex: 1;
+  display: flex;
+  justify-content: center;
+   align-items: stretch;
+  padding: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* IMAGEN lateral */
+.registro-imagen img {
+  height: 100%;
+  object-fit: cover;
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.2)
+}
+
+/* FORMULARIO compacto */
+.registro-formulario {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+}
+.registro-formulario h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Estilo  formulario */
+.registro-formulario input {
+  width: 100%;                  /* Ocupa todo el ancho del contenedor */
+  padding: 12px 15px;           /* Espaciado interno cómodo */
+  margin-bottom: 15px;          /* Espacio entre cada campo */
+  border: 1px solid #ccc;       /* Borde gris claro */
+  border-radius: 8px;           /* Esquinas redondeadas suaves */
+  font-size: 15px;              /* Tamaño legible */
+  box-sizing: border-box;       /* Incluye padding y borde dentro del ancho total */
+  display: block;               /* Cada input en su propia línea */
+}
+
+
+/* BOTONES */
+.btn-registrar {
+  width: 100%;
+  background-color: #2386aa;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.btn-registrar:hover {
+  background-color: #1c6e90;
+}
+
+.btn-iniciar {
+  display: block;
+  margin-top: 15px;
+  text-align: center;
+  color: #2386aa;
+  border: 1px solid #4f7ea8;
+  padding: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.btn-iniciar:hover {
+  background-color: #eaf6fa;
+}
+
+/* Responsive: ocultar imagen en pantallas pequeñas */
+@media (max-width: 967px) {
+  .registro-imagen {
+    display: none;
+  }
+}
+
+/* FOOTER */
+/* PIE DE PÁGINA estilizado con íconos Font Awesome */
+.footer {
+  background-color: #4f7ea8;         /* Fondo azul uniforme */
+  color: white;                      /* Texto blanco */
+  text-align: center;                /* Todo centrado */
+  padding: 20px 0;                   /* Espaciado arriba y abajo */
+  font-size: 14px;
+}
+
+/* Contenedor de íconos */
+.footer .social-icons {
+  margin-top: 10px;
+}
+
+/* Estilo de cada ícono */
+.footer .social-icons a {
+  color: white;                      /* Íconos blancos */
+  margin: 0 10px;                    /* Separación entre ellos */
+  font-size: 20px;                   /* Tamaño de íconos */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* Efecto al pasar el mouse */
+.footer .social-icons a:hover {
+  color: #d0e8f2;                    /* Color claro al hacer hover */
+}

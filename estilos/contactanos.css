@@ -1,5 +1,5 @@
 .navbar {
-    background-color: #4a89ac; /* tu azul personalizado */
+    background-color:  #4f7ea8; /* tu azul personalizado */
 }
 
 .navbar .nav-link,
@@ -69,14 +69,35 @@ body {
     background-color: #2a5380;
 }
 
-/* Footer */
+/* FOOTER */
+/* PIE DE PÁGINA estilizado con íconos Font Awesome */
 .footer {
-    color: #f0f0f0; /* texto claro */
-    background-color: #4a89ac; /* azul */
-    padding: 15px 0;
-    text-align: center;
-    font-weight: 500;
+  background-color: #4f7ea8;         /* Fondo azul uniforme */
+  color: white;                      /* Texto blanco */
+  text-align: center;                /* Todo centrado */
+  padding: 20px 0;                   /* Espaciado arriba y abajo */
+  font-size: 14px;
 }
+
+/* Contenedor de íconos */
+.footer .social-icons {
+  margin-top: 10px;
+}
+
+/* Estilo de cada ícono */
+.footer .social-icons a {
+  color: white;                      /* Íconos blancos */
+  margin: 0 10px;                    /* Separación entre ellos */
+  font-size: 20px;                   /* Tamaño de íconos */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* Efecto al pasar el mouse */
+.footer .social-icons a:hover {
+  color: #d0e8f2;                    /* Color claro al hacer hover */
+}
+
 
 .mb-0
   
