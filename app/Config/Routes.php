@@ -7,5 +7,6 @@ use CodeIgniter\Router\RouteCollection;
  */
 $routes->get('/', 'Home::index');
 $routes->get('/registrar', 'Registrar::index');
+$routes->get('/login', 'Login::index');
 
 

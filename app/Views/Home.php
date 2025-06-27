@@ -30,7 +30,7 @@
                     <li class="nav-item"><a class="nav-link" href="Afiliados.html">Afiliados</a></li>
                     <li class="nav-item"><a class="nav-link" href="/Donaciones.html">Donaciones</a></li>
                     <li class="nav-item"><a class="nav-link" href="/contactanos.html">Contacto</a></li>
-                    <li class="nav-item"><a href="/inicio.html"><button class="btn btn-light mx-2">IniciarSesión</button></a></li>
+                    <li class="nav-item"><a href="<?php echo base_url('login') ?>"><button class="btn btn-light mx-2">Iniciar Sesión</button></a></li>
                     <li class="nav-item"><a href="<?php echo base_url('registrar') ?>"  class="btn btn-secondary btn-dark">Registrarse</a>
                     </li>
 

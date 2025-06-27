@@ -15,69 +15,63 @@
 </head>
 
 <body>
-    <div
-        class="container login-f h-screen items-center flex justify-center">
-        <div class="row login-container shadow">
-            <div class="col-md-6 login-form">
-                <img src="/Imagenes/Logo.png" alt="Adoptarte Logo"
-                    class="logo" href="/homepage.html">
-                <h4>Accede a tu cuenta</h4>
-                <form>
-                    <div class="mb-3">
-                        <label for="email" class="form-label">Dirección
-                            Email</label>
-                        <div class="input-group">
-                            <input
-                                type="email"
-                                class="form-control"
-                                id="email"
-                                placeholder="ejemplo@email.com"
-                                required
-                                oninvalid="this.setCustomValidity('Por favor, introduce tu correo electrónico')"
-                                oninput="this.setCustomValidity('')">
-                            <span class="input-group-text"><i
-                                    class="bi bi-envelope-fill"></i></span>
-                        </div>
+    <div class="container login-f h-screen items-center flex justify-center">
+    <div class="row login-container shadow">
+        
+        <!-- Columna izquierda: formulario -->
+        <div class="col-md-6 login-form">
+            <!-- Logo que redirige al home -->
+            <a href="<?= base_url('/') ?>">
+                <img src="Imagenes/Logo.png" alt="Adoptarte Logo" class="logo">
+            </a>
+            
+            <h4>Accede a tu cuenta</h4>
+            <form>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Dirección Email</label>
+                    <div class="input-group">
+                        <input type="email" class="form-control" id="email" placeholder="ejemplo@email.com"
+                            required
+                            oninvalid="this.setCustomValidity('Por favor, introduce tu correo electrónico')"
+                            oninput="this.setCustomValidity('')">
+                        <span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
                     </div>
-                    <!--contraseña-->
-                    <div class="mb-3">
-                        <label for="password"
-                            class="form-label">Contraseña</label>
-                        <div class="input-group">
-                            <input
-                                type="password"
-                                class="form-control"
-                                id="password"
-                                placeholder="Ingresa la contraseña"
-                                required
-                                oninvalid="this.setCustomValidity('Por favor, introduce tu contraseña')"
-                                oninput="this.setCustomValidity('')">
-                            <span class="input-group-text"><i
-                                    class="bi bi-lock-fill"></i></span>
-                        </div>
-                    </div>
+                </div>
 
-                    <div class="mb-3 text-end">
-                        <a href="#" class="text-primary">¿Olvidaste tu
-                            contraseña?</a>
+                <div class="mb-3">
+                    <label for="password" class="form-label">Contraseña</label>
+                    <div class="input-group">
+                        <input type="password" class="form-control" id="password" placeholder="Ingresa la contraseña"
+                            required
+                            oninvalid="this.setCustomValidity('Por favor, introduce tu contraseña')"
+                            oninput="this.setCustomValidity('')">
+                        <span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
                     </div>
+                </div>
 
-                    <div>
-                        <a href="homepage.html" type="submit"
-                            class="btn btn-primary w-100 login-btn">Inicia
-                            sesión</a>
-                    </div>
+                <div class="mb-3 text-end">
+                    <a href="#" class="text-primary">¿Olvidaste tu contraseña?</a>
+                </div>
 
-                    <div class="text-center mt-3">
-                        <a href="Registrar.html"
-                            class="btn btn-outline-warning w-100 text-orange">Regístrate</a>
-                    </div>
-                </form>
+                <div>
+                    <a href="homepage.html" type="submit"
+                        class="btn btn-primary w-100 login-btn">Inicia sesión</a>
+                </div>
 
-            </div>
-            <div class="col-md-6 d-none d-md-block login-image"></div>
+                <div class="text-center mt-3">
+                    <a href="<?= base_url('/registrar') ?>"
+                        class="btn btn-outline-warning w-100 text-orange">Regístrate</a>
+                </div>
+            </form>
+        </div>
+
+        <!-- Columna derecha: imagen -->
+        <div class="col-md-6 d-none d-md-block p-0">
+            <img src="Imagenes/login.png" alt="Imagen lateral login" class="img-fluid h-100 w-100 object-fit-cover">
         </div>
     </div>
+</div>
+
     <footer class="text-center mb-0 text-white">
         <p>AdoptARTE 2025 © Todos los derechos reservados</p>
         <div class="social-icons">

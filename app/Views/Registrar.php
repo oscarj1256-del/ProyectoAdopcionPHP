@@ -44,8 +44,9 @@
 <body>
   <!-- ENCABEZADO con logo -->
   <header class="encabezado">
-    <img src="Imagenes/Logo.png" alt="AdoptARTE logo" class="logo">
-  </header>
+<a href="<?= base_url('/') ?>">
+                <img src="Imagenes/Logo.png" alt="Adoptarte Logo" class="logo">
+            </a>  </header>
 
   <!-- CONTENEDOR PRINCIPAL (imagen + formulario) -->
   <div class="registro-container">
