@@ -14,5 +14,9 @@ $routes->get('/refugio', 'Refugio::index');
 $routes->get('/afiliados', 'Afiliados::index');
 $routes->get('/donaciones', 'Donaciones::index');
 $routes->get('/contactanos', 'Contactanos::index');
+$routes->get('/afiliados', 'Afiliados::index');
+$routes->get('/donaciones', 'Donaciones::index');
+$routes->get('/contacto', 'Contacto::index');
+
 
 

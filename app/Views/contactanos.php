@@ -1,54 +1,14 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Contáctanos</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
-    <!-- Font Awesome para íconos -->
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> </head>
-    <link rel="stylesheet" href="estilos/contactanos.css" />
-
-</head>
-<body class="d-flex flex-column min-vh-100">
-
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm">
-        <div class="container">
-            <a class="navbar-brand d-flex align-items-center" href="/homepage.html">
-                <img src="/Imagenes/Logo.png" alt="AdoptARTE Logo" height="50" class="me-2" />
-
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto align-items-lg-center">
-                    <li class="nav-item"><a class="nav-link" href="Adopcion.html">Adopción</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Eventos.html">Eventos</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Refugio.html">Refugios</a></li>
-                    <li class="nav-item"><a class="nav-link" href="Afiliados.html">Afiliados</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/Donaciones.html">Donaciones</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="/contactanos.html">Contacto</a></li>
-                    <li class="nav-item ms-3">
-                        <a href="/inicio.html" class="btn btn-light mx-2">Iniciar Sesión</a>
-                    </li>
-                    <li class="nav-item ms-2">
-                        <a href="/Registrar.html" class="btn btn-secondary btn-dark">Registrarse</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+<?= $this->extend('Templates/layout') ?>
+<?= $this->section('contenido') ?>
 
     <!-- Contenido principal -->
     <main class="flex-grow-1 d-flex align-items-center py-5">
-        <div class="container">
+        
             <div class="card shadow-lg rounded-4 p-4 bg-white">
                 <div class="row g-4 justify-content-center align-items-center">
                     <!-- Imagen -->
-                    <div class="col-md-5 d-none d-md-block">
-                        <img src="/Imagenes/contactanos.jpg" alt="Canarios" class="img-fluid rounded-4 shadow-sm" />
+                    <div class="col-md-5">
+                        <img src="Imagenes/Contacto.jpg" alt="Contacto" class="img-fluid rounded-4 shadow-sm" />
                     </div>
 
                     <!-- Formulario -->
@@ -83,7 +43,7 @@
                                 <label for="telefono" class="form-label">Teléfono</label>
                                 <input
                                     type="tel"
-                                    class="form-control" id="telefono" placeholder="Ejemplo: 3101234567" required >
+                                    class="form-control" id="telefono" placeholder="Ejemplo: 3101234567" required maxlength="10">
                                 <div class="invalid-feedback">Solo números permitidos.</div>
                             </div>
 
@@ -105,23 +65,8 @@
                     </div>
                 </div>
             </div>
-        </div>
+        
     </main>
-
-       <!-- FOOTER -->
-        <footer class="footer">
-            <p>AdoptARTE 2025 © Todos los derechos reservados</p>
-
-            <div class="social-icons">
-                <a href="#"><i class="fab fa-x-twitter"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-youtube"></i></a>
-                <a href="#"><i class="fab fa-linkedin"></i></a>
-            </div>
-        </footer>
-
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
     <!-- Validación JS -->
     <script>
@@ -187,5 +132,5 @@
             }
         });
     </script>
-</body>
-</html>
+
+<?= $this->endSection() ?>

@@ -14,47 +14,49 @@
 </head>
 
 <body>
-
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark">
-        <div class="container" style="max-height: 50px;">
-
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                <ul class="navbar-nav align-items-center gap-2">
-                    <li class="nav-item"><a class="nav-link" href="<?= base_url('/adopcion') ?>">Adopción</a></li>
-                    <li class="nav-item"><a class="nav-link" href="<?= base_url('/eventos') ?>">Eventos</a></li>
-                    <li class="nav-item"><a class="nav-link" href="<?= base_url('/refugio') ?>">Refugios</a></li>
-                    <li class="nav-item"><a class="nav-link" href="<?= base_url('/afiliados') ?>">Afiliados</a></li>
-                    <li class="nav-item"><a class="nav-link" href="<?= base_url('/donaciones') ?>">Donaciones</a></li>
-                    <li class="nav-item"><a class="nav-link" href="<?= base_url('/contactanos') ?>">Contacto</a></li>
-                    <li class="nav-item"><a href="<?= base_url('login') ?>"><button class="btn btn-light mx-2">Iniciar Sesión</button></a></li>
-                    <li class="nav-item"><a href="<?= base_url('registrar') ?>" class="btn btn-secondary btn-dark">Registrarse</a></li>
-                </ul>
+    <div class="wrapper">
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container" style="max-height: 50px;">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav align-items-center gap-2">
+                        <li class="nav-item"><a class="nav-link" href="<?= base_url('/adopcion') ?>">Adopción</a></li>
+                        <li class="nav-item"><a class="nav-link" href="<?= base_url('/eventos') ?>">Eventos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="<?= base_url('/refugio') ?>">Refugios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="<?= base_url('/afiliados') ?>">Afiliados</a></li>
+                        <li class="nav-item"><a class="nav-link" href="<?= base_url('/donaciones') ?>">Donaciones</a></li>
+                        <li class="nav-item"><a class="nav-link" href="<?= base_url('/contacto') ?>">Contacto</a></li>
+                        <li class="nav-item"><a href="<?= base_url('login') ?>"><button class="btn btn-light mx-2">Iniciar Sesión</button></a></li>
+                        <li class="nav-item"><a href="<?= base_url('registrar') ?>" class="btn btn-secondary btn-dark">Registrarse</a></li>
+                    </ul>
+                </div>
+                <a class="navbar-brand" href="<?= base_url('/') ?>">
+                    <img src="<?= base_url('Imagenes/Logo.png') ?>" alt="AdoptARTE Logo" height="110">
+                </a>
             </div>
-            <a class="navbar-brand" href="<?= base_url('/') ?>">
-                <img src="<?= base_url('Imagenes/Logo.png') ?>" alt="AdoptARTE Logo" height="120">
-            </a>
-        </div>
-    </nav>
+        </nav>
 
-    <!-- Contenido principal -->
-    <?= $this->renderSection('contenido') ?>
+        <!-- Contenido principal -->
+        <main>
+            <div class="container py-5">
+                <?= $this->renderSection('contenido') ?>
+            </div>
+        </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <p>AdoptARTE 2025 a product Developed by Linda Ortiz/ Oscar Vaneagas © Todos los derechos reservados</p>
-        <p></p>
-        <div class="social-icons">
-            <a href="#"><i class="fab fa-x-twitter"></i></a>
-            <a href="#"><i class="fab fa-instagram"></i></a>
-            <a href="#"><i class="fab fa-youtube"></i></a>
-            <a href="#"><i class="fab fa-linkedin-in"></i></a>
-        </div>
-    </footer>
-
+        <!-- Footer -->
+        <footer class="footer">
+            <p>AdoptARTE 2025 a product Developed by Linda Ortiz/ Oscar Vaneagas © Todos los derechos reservados</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </footer>
+    </div>
 </body>
 
 </html>

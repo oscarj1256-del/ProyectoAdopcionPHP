@@ -1,44 +1,14 @@
-<!DOCTYPE html>
-<html lang="es">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Afiliados</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
-    <link rel="stylesheet"
-            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> </head>
     <link rel="stylesheet" href="estilos/Afiliados.css" />
 </head>
-<body>
 
-<nav class="navbar navbar-expand-lg navbar-dark">
-    <div class="container">
-        <a class="navbar-brand" href="#">
-            <img src="/Imagenes/Logo.png" alt="AdoptARTE Logo" height="50" />
-        </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item"><a class="nav-link" href="Adopcion.html">Adopción</a></li>
-                <li class="nav-item"><a class="nav-link" href="Eventos.html">Eventos</a></li>
-                <li class="nav-item"><a class="nav-link" href="Refugio.html">Refugios</a></li>
-                <li class="nav-item"><a class="nav-link active" href="Afiliados.html">Afiliados</a></li>
-                <li class="nav-item"><a class="nav-link" href="/Donaciones.html">Donaciones</a></li>
-                <li class="nav-item"><a class="nav-link" href="/contactanos.html">Contacto</a></li>
-                <li class="nav-item"><a href="/inicio.html"><button class="btn btn-light mx-2">Iniciar Sesión</button></a></li>
-                <li class="nav-item"><button class="btn btn-secondary btn-dark">Registrarse</button></li>
-            </ul>
-        </div>
-    </div>
-</nav>
-
-<section class="blanco py-5">
+<?= $this->extend('Templates/layout') ?>
+<?= $this->section('contenido') ?>
+<section>
     <div class="container">
 
         <!-- Introducción -->
-        <div class="mb-5 text-center">
+        <div class=" text-center">
             <h2 class="fw-bold">Nuestros Afiliados</h2>
             <p class="lead text-secondary">
                 Gracias a nuestros aliados, podemos continuar rescatando y cuidando a cientos de mascotas. ¡Conócelos y únete a nuestra causa!
@@ -50,7 +20,7 @@
             <!-- Tarjeta afiliado 1 -->
             <div class="col-md-4">
                 <div class="card afiliado-card h-100 shadow-sm">
-                    <img src="/Imagenes/veterinaria.png" class="card-img-top" alt="Veterinaria Salud Animal" />
+                    <img src="Imagenes/veterinaria.png" class="card-img-top" alt="Veterinaria Salud Animal" />
                     <div class="card-body">
                         <h5 class="card-title">Veterinaria Salud Animal</h5>
                         <p class="card-text">
@@ -64,7 +34,7 @@
             <!-- Tarjeta afiliado 2 -->
             <div class="col-md-4">
                 <div class="card afiliado-card h-100 shadow-sm">
-                    <img src="/Imagenes/sale-comida.jpg" class="card-img-top" alt="Tienda Amigos Peludos" />
+                    <img src="Imagenes/sale-comida.jpg" class="card-img-top" alt="Tienda Amigos Peludos" />
                     <div class="card-body">
                         <h5 class="card-title">Tienda Amigos Peludos</h5>
                         <p class="card-text">
@@ -78,7 +48,7 @@
             <!-- Tarjeta afiliado 3 -->
             <div class="col-md-4">
                 <div class="card afiliado-card h-100 shadow-sm">
-                    <img src="/Imagenes/refugio.png" class="card-img-top" alt="Refugio Patitas Felices" />
+                    <img src="Imagenes/refugio.png" class="card-img-top" alt="Refugio Patitas Felices" />
                     <div class="card-body">
                         <h5 class="card-title">Refugio Patitas Felices</h5>
                         <p class="card-text">
@@ -160,17 +130,4 @@
         form.reset();
     });
 </script>
-
-</body>
-<!-- FOOTER -->
-        <footer class="footer">
-            <p>AdoptARTE 2025 © Todos los derechos reservados</p>
-
-            <div class="social-icons">
-                <a href="#"><i class="fab fa-x-twitter"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-youtube"></i></a>
-                <a href="#"><i class="fab fa-linkedin"></i></a>
-            </div>
-        </footer>
-</html>
+<?= $this->endSection() ?>

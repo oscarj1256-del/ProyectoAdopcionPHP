@@ -4,8 +4,8 @@
 <link rel="stylesheet" href="<?= base_url('estilos/Adopcion.css') ?>">
 
 
-<div class="container my-5">
-        <h1 class="text-center fw-bold mb-4">Eventos</h1>
+<div>
+        <h1 class="text-center fw-bold">Eventos</h1>
         <div class="row g-4 justify-content-center">
             <!-- Tarjeta 1 -->
             <div class="col-md-4">

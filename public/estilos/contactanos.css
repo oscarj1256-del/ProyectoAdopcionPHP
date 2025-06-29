@@ -1,121 +1,14 @@
-.navbar {
-    background-color:  #4f7ea8; /* tu azul personalizado */
+.full-height-card {
+    height: 100%;
 }
 
-.navbar .nav-link,
-.navbar-brand span {
-    color: #f0f0f0;
-    transition: color 0.3s ease;
+.card-contact {
+    height: 100%;
 }
 
-.navbar .nav-link:hover,
-.navbar .nav-link.active {
-    color: #c0cddf; /* Amarillo cálido */
-}
-
-.navbar-toggler {
-    border-color: #f0f0f0;
-}
-
-/* Body */
-body {
-    background-color: #e9f0f7;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
-
-/* Card */
-.card {
-    border: none;
-}
-
-/* Form controls */
-.form-control {
-    border-radius: 12px;
-    background-color: #f7f9fc;
-    border: 1px solid #ced4da;
-    transition: border-color 0.3s ease, box-shadow 0.3s ease;
-}
-
-.form-control:focus {
-    background-color: #fff;
-    border-color: #3a6ea5;
-    box-shadow: 0 0 8px rgba(58, 110, 165, 0.4);
-    outline: none;
-}
-
-.is-valid {
-    border-color: #28a745 !important;
-}
-
-.is-invalid {
-    border-color: #dc3545 !important;
-}
-
-/* Labels */
-.form-label {
-    font-weight: 600;
-    color: #3a3a3a;
-}
-
-/* Botones */
-.btn-primary {
-    background-color: #4a89ac;
-    border: none;
-    border-radius: 12px;
-    transition: background-color 0.3s ease;
-}
-
-.btn-primary:hover {
-    background-color: #2a5380;
-}
-
-/* FOOTER */
-/* PIE DE PÁGINA estilizado con íconos Font Awesome */
-.footer {
-  background-color: #4f7ea8;         /* Fondo azul uniforme */
-  color: white;                      /* Texto blanco */
-  text-align: center;                /* Todo centrado */
-  padding: 20px 0;                   /* Espaciado arriba y abajo */
-  font-size: 14px;
-}
-
-/* Contenedor de íconos */
-.footer .social-icons {
-  margin-top: 10px;
-}
-
-/* Estilo de cada ícono */
-.footer .social-icons a {
-  color: white;                      /* Íconos blancos */
-  margin: 0 10px;                    /* Separación entre ellos */
-  font-size: 20px;                   /* Tamaño de íconos */
-  text-decoration: none;
-  transition: color 0.3s ease;
-}
-
-/* Efecto al pasar el mouse */
-.footer .social-icons a:hover {
-  color: #d0e8f2;                    /* Color claro al hacer hover */
-}
-
-
-.mb-0
-  
-  {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-
-/* Imagen */
-img.rounded-4 {
-    border-radius: 1rem !important;
-}
-
-/* Responsive improvements */
-@media (max-width: 767.98px) {
-    .navbar-nav .nav-link {
-        padding: 0.5rem 1rem;
-    }
+.card-contact .img-full {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 0.5rem; /* opcional para mantener esquinas redondeadas */
 }

@@ -1,6 +1,3 @@
-<!DOCTYPE html>
-<html lang="es">
-
 <head>
   <meta charset="UTF-8">
   <title>Registro - AdoptARTE</title>
@@ -16,26 +13,6 @@
       font-size: 0.8rem;
       margin: 4px 0 8px 0;
       display: block;
-    }
-
-    .campo {
-      margin-bottom: 16px;
-    }
-
-    /* Quitamos borde rojo por defecto */
-    input {
-      border: 1px solid #ccc;
-      padding: 8px;
-      border-radius: 4px;
-      width: 100%;
-      box-sizing: border-box;
-    }
-
-    .toggle-password {
-      position: absolute;
-      right: 10px;
-      top: 12px;
-      cursor: pointer;
     }
   </style>
 
@@ -95,7 +72,7 @@
 
         <!-- Contraseña -->
         <div class="campo" style="position: relative;">
-          <input type="password" id="password" name="password" placeholder="Contraseña " maxlength="15
+          <input type="password" id="password" name="password" placeholder="Contraseña " maxlength=15
             pattern="(?=.*[A-Z])(?=.*\d)(?=.*[!@#$%^&*.,?]).{8,10}"
             title="Debe tener entre 8 y 10 caracteres, incluir una mayúscula, un número y un símbolo" required />
           <i class="fa fa-eye toggle-password" onclick="mostrarContrasena('password', this)"></i>
@@ -112,7 +89,7 @@
         </div>
 
         <button type="submit" class="btn-registrar">Registrar</button>
-        <a href="inicio.html" class="btn-iniciar">Iniciar sesión</a>
+        <a href="<?php echo base_url('login'); ?>" class="btn-iniciar">Iniciar sesión</a>
       </form>
     </div>
   </div>
@@ -182,7 +159,7 @@
   const error = document.getElementById("error-email");
 
   // Lista de dominios válidos
-  //const dominiosPermitidos = ["gmail.com", "hotmail.com", "outlook.com", "yahoo.com", "adoptarte.org","sena.edu.co"];
+  const dominiosPermitidos = ["gmail.com", "hotmail.com", "outlook.com", "yahoo.com","sena.edu.co"];
 
   // Extraer dominio del email
   const partes = valor.split("@");
@@ -190,7 +167,7 @@
   if (partes.length === 2 && dominiosPermitidos.includes(partes[1].toLowerCase())) {
     error.textContent = "";
   } else {
-    error.textContent = "Correo inválido. Debe usar @";
+    error.textContent = "Correo inválido. Debe usar @ y dominio permitido (gmail.com, hotmail.com, outlook.com, yahoo.com, sena.edu.co).";
   }
 });
 
@@ -220,18 +197,3 @@
     });
   </script>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <p>AdoptARTE 2025 © Todos los derechos reservados</p>
-
-    <div class="social-icons">
-      <a href="#"><i class="fab fa-x-twitter"></i></a>
-      <a href="#"><i class="fab fa-instagram"></i></a>
-      <a href="#"><i class="fab fa-youtube"></i></a>
-      <a href="#"><i class="fab fa-linkedin"></i></a>
-    </div>
-  </footer>
-
-</body>
-
-</html>
