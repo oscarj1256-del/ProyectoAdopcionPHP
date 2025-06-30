@@ -36,19 +36,19 @@
             <div style="max-width: 1000px; max-height: 400px; overflow-y: auto;">
                 <div class="row g-3">
                     <div class="col-12">
-                        <div class="card h-100 shadow-sm"><div class="card-body"><h5 class="card-title">Interfaz amigable</h5><p class="card-text">"La página tiene un diseño muy limpio..."</p></div></div>
+                        <div class="card h-100 shadow-sm"><div class="card-body"><h5 class="card-title">Rapidez en la respuesta</h5><p class="card-text">"La respuesta a mi solicitud de adopcion fue muy rapida..."</p></div></div>
                     </div>
                     <div class="col-12">
                         <div class="card h-100 shadow-sm"><div class="card-body"><h5 class="card-title">Variedad de animales</h5><p class="card-text">"Buena selección de mascotas..."</p></div></div>
                     </div>
                     <div class="col-12">
-                        <div class="card h-100 shadow-sm"><div class="card-body"><h5 class="card-title">Proceso claro</h5><p class="card-text">"Me gustó lo claro del proceso..."</p></div></div>
+                        <div class="card h-100 shadow-sm"><div class="card-body"><h5 class="card-title">Adopatar es Sencillo</h5><p class="card-text">"Dspues de llenar el formulario el proceso fue muy sencillo..."</p></div></div>
                     </div>
                     <div class="col-12">
-                        <div class="card h-100 shadow-sm"><div class="card-body"><h5 class="card-title">Más información</h5><p class="card-text">"Sería bueno saber más antecedentes..."</p></div></div>
+                        <div class="card h-100 shadow-sm"><div class="card-body"><h5 class="card-title">Más información</h5><p class="card-text">"Sería bueno saber más antecedentes de las mascotas..."</p></div></div>
                     </div>
                     <div class="col-12">
-                        <div class="card h-100 shadow-sm"><div class="card-body"><h5 class="card-title">Atención rápida</h5><p class="card-text">"Recibí respuesta inmediata..."</p></div></div>
+                        <div class="card h-100 shadow-sm"><div class="card-body"><h5 class="card-title">Atención rápida</h5><p class="card-text">"Recibí respuesta inmediata a mi petición..."</p></div></div>
                     </div>
                     <div class="col-12">
                         <div class="card h-100 shadow-sm"><div class="card-body"><h5 class="card-title">Más imágenes</h5><p class="card-text">"Agregar más fotos o videos sería genial..."</p></div></div>
@@ -62,7 +62,7 @@
 <section class="container my-5">
     <h2 class="text-center mb-4">Ubicación</h2>
     <div class="map-fixed-size mx-auto">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18...etc" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-    </div>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d509181.6926503359!2d-73.7337364!3d4.4144574!3m2!1i1024!2i768!4f13.1!2m1!1srefugios%20de%20mascotas%20en%20bogota!5e0!3m2!1ses!2sco!4v1751185295462!5m2!1ses!2sco" 
+    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>    </div>
 </section>
 <?= $this->endSection() ?>

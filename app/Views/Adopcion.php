@@ -8,26 +8,24 @@
 
     <!-- Columna izquierda: Filtros -->
     <div class="col-md-3 filtros-box">
-      <p><strong>Palabras clave</strong></p>
-      <span class="badge bg-secondary">Perros</span>
-      <span class="badge bg-secondary">Gatos</span>
-      <span class="badge bg-secondary">Pequeños</span>
-      <span class="badge bg-secondary">Grandes</span>
-      <span class="badge bg-secondary">Medianos</span>
+      <div id="badges-container" class="mb-3 d-none">
+        <p><strong>Filtros Aplicados</strong></p>
+        <div id="selected-badges"></div>
+      </div>
 
       <p class="mt-3"><strong>Tipo</strong></p>
-      <div><input type="checkbox" checked> Perros</div>
-      <div><input type="checkbox"> Gatos</div>
+      <div><input type="checkbox" class="filtro" data-label="Perros"> Perros</div>
+      <div><input type="checkbox" class="filtro" data-label="Gatos"> Gatos</div>
 
       <p class="mt-3"><strong>Raza</strong></p>
-      <div><input type="checkbox"> Criollo</div>
-      <div><input type="checkbox"> Salchicha</div>
-      <div><input type="checkbox"> Angora</div>
+      <div><input type="checkbox" class="filtro" data-label="Criollo"> Criollo</div>
+      <div><input type="checkbox" class="filtro" data-label="Salchicha"> Salchicha</div>
+      <div><input type="checkbox" class="filtro" data-label="Angora"> Angora</div>
 
       <p class="mt-3"><strong>Tamaño</strong></p>
-      <div><input type="checkbox" checked> Pequeños</div>
-      <div><input type="checkbox"> Medianos</div>
-      <div><input type="checkbox"> Grandes</div>
+      <div><input type="checkbox" class="filtro" data-label="Pequeños"> Pequeños</div>
+      <div><input type="checkbox" class="filtro" data-label="Medianos"> Medianos</div>
+      <div><input type="checkbox" class="filtro" data-label="Grandes"> Grandes</div>
     </div>
 
     <!-- Columna derecha: Resultados -->
@@ -54,13 +52,18 @@
         ];
 
         foreach ($mascotas as $m) : ?>
-          <div class="col-md-4 mb-4 text-center">
-            <img src="<?= base_url('Imagenes/' . $m['img']) ?>" class="img-fluid" alt="<?= $m['nombre'] ?>">
-            <p><strong>Nombre:</strong> <?= $m['nombre'] ?></p>
-            <p><strong>Edad:</strong> <?= $m['edad'] ?></p>
-            <p><strong>Tipo Mascota:</strong> <?= $m['tipo'] ?></p>
-            <p><strong>Raza:</strong> <?= $m['raza'] ?></p>
-            <p><strong>Sexo:</strong> <?= $m['sexo'] ?></p>
+          <div class="col-md-4 mb-4">
+            <div class="tinder-card">
+              <img src="<?= base_url('Imagenes/' . $m['img']) ?>" alt="<?= $m['nombre'] ?>">
+              <div class="tinder-info">
+                <h5><?= $m['nombre'] ?>, <small><?= $m['edad'] ?></small></h5>
+                <p><?= $m['tipo'] ?> • <?= $m['raza'] ?> • <?= $m['sexo'] ?></p>
+              </div>
+              <div class="tinder-actions">
+                <button class="btn-info" title="Más información"><i class="fas fa-info-circle"></i></button>
+                <button class="btn-like" title="Adoptar"><i class="fas fa-heart"></i></button>
+              </div>
+            </div>
           </div>
         <?php endforeach; ?>
       </div>
@@ -79,4 +82,45 @@
     </div>
   </div>
 </div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const checkboxes = document.querySelectorAll('.filtro');
+  const badgesContainer = document.getElementById('badges-container');
+  const selectedBadges = document.getElementById('selected-badges');
+
+  const categorias = [
+    'Perros', 'Gatos',
+    'Criollo', 'Salchicha', 'Angora',
+    'Pequeños', 'Medianos', 'Grandes'
+  ];
+
+  function actualizarBadges() {
+    const seleccionados = Array.from(checkboxes)
+      .filter(ch => ch.checked)
+      .map(ch => ch.dataset.label);
+
+    selectedBadges.innerHTML = '';
+
+    const ordenados = categorias.filter(cat => seleccionados.includes(cat));
+
+    if (ordenados.length > 0) {
+      badgesContainer.classList.remove('d-none');
+      ordenados.forEach(label => {
+        const badge = document.createElement('span');
+        badge.className = 'badge bg-primary me-1 mt-1';
+        badge.innerText = label;
+        selectedBadges.appendChild(badge);
+      });
+    } else {
+      badgesContainer.classList.add('d-none');
+    }
+  }
+
+  checkboxes.forEach(ch => ch.addEventListener('change', actualizarBadges));
+  actualizarBadges(); // inicializa badges con checkboxes ya seleccionados
+});
+</script>
+
 <?= $this->endSection() ?>
+
+
