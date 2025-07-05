@@ -1,4 +1,4 @@
-<?= $this->extend('Templates/layout') ?>
+<?= $this->extend('Template/layout') ?>
 <?= $this->section('contenido') ?>
 
 
@@ -23,15 +23,17 @@
 
 
     <section class="container my-5" id="donaciones">
-        <div class="row">
+        <div class="row align-items-center"> 
             <!-- Información y motivación -->
             <div class="col-md-6 mb-4">
+
                 <h1>¡Ayúdanos a Cambiar Vidas!</h1>
+                <img src="Imagenes/Perro3.jpg" class="img-fluid rounded"
+                    alt="Donación de alimentos a mascotas">
                 <p class="fs-5"> Con tu ayuda podemos alimentar, cuidar y encontrar un
                     hogar para cientos de animales abandonados. Puedes donar
                     dinero o alimentos. </p>
-                <img src="Imagenes/Perro3.jpg" class="img-fluid rounded"
-                    alt="Donación de alimentos a mascotas">
+                
             </div>
 
             <!-- Formulario -->

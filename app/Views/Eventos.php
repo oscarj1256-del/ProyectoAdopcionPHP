@@ -1,4 +1,4 @@
-<?= $this->extend('templates/layout') ?>
+<?= $this->extend('template/layout') ?>
 
 <?= $this->section('contenido') ?>
 <link rel="stylesheet" href="<?= base_url('estilos/Adopcion.css') ?>">

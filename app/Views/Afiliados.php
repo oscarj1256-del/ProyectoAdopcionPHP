@@ -2,7 +2,7 @@
     <link rel="stylesheet" href="estilos/Afiliados.css" />
 </head>
 
-<?= $this->extend('Templates/layout') ?>
+<?= $this->extend('Template/layout') ?>
 <?= $this->section('contenido') ?>
 <section>
     <div class="container">

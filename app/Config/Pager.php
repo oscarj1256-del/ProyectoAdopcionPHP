@@ -8,7 +8,7 @@ class Pager extends BaseConfig
 {
     /**
      * --------------------------------------------------------------------------
-     * Templates
+     * Template
      * --------------------------------------------------------------------------
      *
      * Pagination links are rendered out using views to configure their
@@ -20,7 +20,7 @@ class Pager extends BaseConfig
      *
      * @var array<string, string>
      */
-    public array $templates = [
+    public array $template = [
         'default_full'   => 'CodeIgniter\Pager\Views\default_full',
         'default_simple' => 'CodeIgniter\Pager\Views\default_simple',
         'default_head'   => 'CodeIgniter\Pager\Views\default_head',

@@ -33,7 +33,7 @@ class Validation extends BaseConfig
      *
      * @var array<string, string>
      */
-    public array $templates = [
+    public array $template = [
         'list'   => 'CodeIgniter\Validation\Views\list',
         'single' => 'CodeIgniter\Validation\Views\single',
     ];

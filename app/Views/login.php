@@ -1,88 +1,88 @@
-<!DOCTYPE html>
-<html lang="es">
 
+
+
+<?php if(session('mensaje')): ?>
+<div class = 'alert alert-danger'><?= session('mensaje')  ?></div> <!-- para mostar el mensaje del controlador Login cuando las credenciales no son correctas-->
+<?php endif ?>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Iniciar Sesión</title>
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-        rel="stylesheet">
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
-        rel="stylesheet">
-    <link rel="stylesheet" href="estilos/inicio.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="<?= base_url('estilos/inicio.css') ?>">
+
 </head>
 
 <body>
-    <div class="container login-f h-screen items-center flex justify-center">
-    <div class="row login-container shadow">
-        
-        <!-- Columna izquierda: formulario -->
-        <div class="col-md-6 login-form">
-            <!-- Logo que redirige al home -->
-            <a href="<?= base_url('/') ?>">
-                <img src="Imagenes/Logo.png" alt="Adoptarte Logo" class="logo">
-            </a>
-            
-            <h4>Accede a tu cuenta</h4>
-            <form>
-                <div class="mb-3">
-                    <label for="email" class="form-label">Dirección Email</label>
-                    <div class="input-group">
-                        <input type="email" class="form-control" id="email" placeholder="ejemplo@email.com"
-                            required
-                            oninvalid="this.setCustomValidity('Por favor, introduce tu correo electrónico')"
-                            oninput="this.setCustomValidity('')">
-                        <span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
+    <div class="container login-f h-screen d-flex justify-content-center align-items-center">
+        <div class="row login-container shadow rounded overflow-hidden w-100" style="max-width: 900px;">
+
+            <!-- Columna izquierda: formulario -->
+            <div class="col-md-6 p-4 bg-white">
+                <!-- Logo que redirige al home -->
+                <a href="<?= base_url('/') ?>">
+                    <img src="<?= base_url('Imagenes/Logo.png')?>"alt="Adoptarte Logo" class="logo mb-3">
+                    
+                </a>
+
+                <h4 class="mb-4">Accede a tu cuenta</h4>
+
+                <!-- Mostrar mensaje del controlador si las credenciales fallan -->
+                <?php if (session('mensaje')): ?>
+                    <div class="alert alert-danger"><?= session('mensaje') ?></div>
+                <?php endif; ?>
+
+                <!-- FORMULARIO corregido -->
+                <form method="post" action="<?= base_url('/login/acceder'); ?>">
+                    <!-- EMAIL -->
+                    <div class="mb-3">
+                        <label for="usuario" class="form-label">Correo electrónico</label>
+                        <div class="input-group">
+                            <input type="email" name="usuario" class="form-control" id="usuario"
+                                placeholder="ejemplo@correo.com" required
+                                oninvalid="this.setCustomValidity('Por favor, introduce tu correo electrónico')"
+                                oninput="this.setCustomValidity('')">
+                            <span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
+                        </div>
                     </div>
-                </div>
 
-                <div class="mb-3">
-                    <label for="password" class="form-label">Contraseña</label>
-                    <div class="input-group">
-                        <input type="password" class="form-control" id="password" placeholder="Ingresa la contraseña"
-                            required
-                            oninvalid="this.setCustomValidity('Por favor, introduce tu contraseña')"
-                            oninput="this.setCustomValidity('')">
-                        <span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
+                    <!-- CONTRASEÑA -->
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Contraseña</label>
+                        <div class="input-group">
+                            <input type="password" name="password" class="form-control" id="password"
+                                placeholder="Ingresa la contraseña" required
+                                oninvalid="this.setCustomValidity('Por favor, introduce tu contraseña')"
+                                oninput="this.setCustomValidity('')">
+                            <span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
+                        </div>
                     </div>
-                </div>
 
-                <div class="mb-3 text-end">
-                    <a href="#" class="text-primary">¿Olvidaste tu contraseña?</a>
-                </div>
+                    <!-- OLVIDÓ CONTRASEÑA -->
+                    <div class="mb-3 text-end">
+                        <a href="#" class="text-primary">¿Olvidaste tu contraseña?</a>
+                    </div>
 
-                <div>
-                    <a href="homepage.html" type="submit"
-                        class="btn btn-primary w-100 login-btn">Inicia sesión</a>
-                </div>
+                    <!-- BOTÓN LOGIN -->
+                    <div class="d-grid mb-2">
+                        <button type="submit" class="btn btn-primary w-100 login-btn">Inicia sesión</button>
+                    </div>
 
-                <div class="text-center mt-3">
-                    <a href="<?= base_url('/registrar') ?>"
-                        class="btn btn-outline-warning w-100 text-orange">Regístrate</a>
-                </div>
-            </form>
-        </div>
+                    <!-- BOTÓN REGISTRO -->
+                    <div class="text-center">
+                        <a href="<?= base_url('/registrar') ?>" class="btn btn-outline-warning w-100 text-orange">Regístrate</a>
+                    </div>
+                </form>
+            </div>
 
-        <!-- Columna derecha: imagen -->
-        <div class="col-md-6 d-none d-md-block p-0">
-            <img src="Imagenes/login.png" alt="Imagen lateral login" class="img-fluid h-100 w-100 object-fit-cover">
+            <!-- Columna derecha: imagen -->
+            <div class="col-md-6 d-none d-md-block p-0">
+                <img src="<?= base_url('Imagenes/login.png')?>" alt="Imagen lateral login" class="img-fluid h-100 w-100 object-fit-cover">
+            </div>
         </div>
     </div>
-</div>
 
-    <footer class="text-center mb-0 text-white">
-        <p>AdoptARTE 2025 © Todos los derechos reservados</p>
-        <div class="social-icons">
-            <a href="#"><i class="bi bi-twitter"></i></a>
-            <a href="#"><i class="bi bi-instagram"></i></a>
-            <a href="#"><i class="bi bi-youtube"></i></a>
-            <a href="#"><i class="bi bi-linkedin"></i></a>
-        </div>
-    </footer>
-    <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
-</html>

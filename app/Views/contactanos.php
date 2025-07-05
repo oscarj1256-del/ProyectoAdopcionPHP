@@ -1,4 +1,4 @@
-<?= $this->extend('Templates/layout') ?>
+<?= $this->extend('Template/layout') ?>
 <?= $this->section('contenido') ?>
 
     <!-- Contenido principal -->

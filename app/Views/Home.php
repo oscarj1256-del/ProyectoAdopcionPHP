@@ -1,4 +1,4 @@
-<?= $this->extend('templates/layout') ?>
+<?= $this->extend('template/layout') ?>
 
 <?= $this->section('contenido') ?>
 <header class="container my-4">

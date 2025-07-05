@@ -1,99 +1,61 @@
-/* Fuente global para todo el sitio */
-.navbar {
-    background-color: #4f7ea8; /* tu azul personalizado */
-}
+/* ===========================================
+  Sección de inspiración (primera imagen + texto)
+   =========================================== */
 .inspiracion-section {
-  background-color: #f8f9fa; /* Color claro y suave */
-}
-
-.inspiracion-section h2 {
-  color: #1d3557;
+  background-color: #f8f9fa;
+  /* Fondo claro para la sección de inspiración */
 }
 
 .inspiracion-section p {
   color: #333;
+  /* Color de texto para mayor legibilidad */
 }
 
 
-  .donation-section {
-    background-image: url('Imagenes/fondo-donacion.jpg'); /* Asegúrate de tener esta imagen */
-    background-size: cover;
-    background-position: center;
-    padding: 80px 0;
-    min-height: 100vh;
-    position: relative;
-    color: white;
-  }
-
-  .donation-overlay {
-    background: rgba(0, 0, 0, 0.5);
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-  }
-
-  .donation-content {
-    position: relative;
-    z-index: 2;
-  }
-
-  .donation-box {
-    background-color: rgba(255, 255, 255, 0.95);
-    border-radius: 20px;
-    padding: 30px;
-    color: #333;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
-  }
-
-  .donation-box h4 {
-    font-weight: 600;
-    color: #1d3557;
-  }
-
-  .btn-toggle-group .btn {
-    border-radius: 20px;
-    margin: 5px;
-  }
-
-  .donation-box .btn-donate {
-    background-color: #007bff;
-    color: white;
-    font-weight: bold;
-    border-radius: 30px;
-  }
-
-  .donation-box input,
-  .donation-box select {
-    border-radius: 10px;
-  }
-
-  /* FOOTER */
-/* PIE DE PÁGINA estilizado con íconos Font Awesome */
-.footer {
-  background-color: #4f7ea8;         /* Fondo azul uniforme */
-  color: white;                      /* Texto blanco */
-  text-align: center;                /* Todo centrado */
-  padding: 20px 0;                   /* Espaciado arriba y abajo */
-  font-size: 14px;
+/* ===========================================
+  Tarjeta de donación (formulario)
+   =========================================== */
+.donation-box {
+  background-color: rgba(255, 255, 255, 0.95);
+  /* Fondo blanco semitransparente */
+  border-radius: 20px;
+  /* Bordes redondeados */
+  padding: 30px;
+  /* Espaciado interno */
+  color: #333;
+  /* Color del texto */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  /* Sombra suave */
 }
 
-/* Contenedor de íconos */
-.footer .social-icons {
-  margin-top: 10px;
+.donation-box h4 {
+  font-weight: 600;
+  color: #1d3557;
+  /* Azul oscuro para títulos */
 }
 
-/* Estilo de cada ícono */
-.footer .social-icons a {
-  color: white;                      /* Íconos blancos */
-  margin: 0 10px;                    /* Separación entre ellos */
-  font-size: 20px;                   /* Tamaño de íconos */
-  text-decoration: none;
-  transition: color 0.3s ease;
+/* Botones de selección de tipo de donación */
+.btn-toggle-group .btn {
+  border-radius: 20px;
+  margin: 5px;
 }
 
-/* Efecto al pasar el mouse */
-.footer .social-icons a:hover {
-  color: #d0e8f2;                    /* Color claro al hacer hover */
+/* Botón principal para donar */
+.donation-box .btn-donate {
+  background-color: #007bff;
+  /* Azul Bootstrap */
+  color: white;
+  font-weight: bold;
+  border-radius: 30px;
 }
 
+/* Campos de texto y selección del formulario */
+.donation-box input,
+.donation-box select {
+  border-radius: 10px;
+  /* Bordes redondeados suaves */
+}
 
+#donaciones .col-md-6 {
+  min-height: 100%;
+}
