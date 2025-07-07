@@ -7,12 +7,7 @@ echo $this->extend('Template/layout'); ?>
 
 
 <div class="container mt-4">
-    <div class="d-flex justify-content-between align-items-center mb-3">
-        <h2><i class="fas fa-users-cog"></i> Gestión de usuarios</h2>
-        <a href="<?= base_url('/logout'); ?>" class="btn btn-outline-danger">
-            <i class="fas fa-sign-out-alt"></i> Cerrar sesión
-        </a>
-    </div>
+    
 
     <div class="card shadow-sm">
         <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">

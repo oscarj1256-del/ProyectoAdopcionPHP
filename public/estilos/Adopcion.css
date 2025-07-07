@@ -84,6 +84,32 @@ input[type="text"] {
   padding: 8px 14px;
 }
 
+/* Esto aplicará a ambos elementos por igual */
+.btn-info {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  background-color: #17a2b8; /* Color de fondo azul info */
+  color: white;
+  border: none;
+  cursor: pointer;
+  text-decoration: none; /* Esto es importante para el enlace <a> */
+  font-size: 1rem;
+}
+
+/* Estilos para el ícono dentro del botón/enlace */
+.btn-info i {
+  font-size: 1.2rem;
+}
+
+/* Estilos para el hover */
+.btn-info:hover {
+  background-color: #138496;
+  color: white;
+}
+
 /* Paginación */
 .pagination .page-link {
   color: #4f7ea8;
@@ -107,5 +133,29 @@ input[type="text"] {
   .col-md-4 {
     width: 100%;
     margin-bottom: 20px;
+  }
+}
+
+
+/* Ancho limitado del contenedor general */
+.container {
+  max-width: 95%;
+}
+
+/* Aumentar paddings y altura de filtros */
+.btn-lg {
+  padding: 10px 22px;
+  font-size: 1rem;
+}
+
+input.form-control-lg {
+  padding: 10px 16px;
+}
+
+/* Cards con menos margen lateral en pantallas grandes */
+@media (min-width: 992px) {
+  .col-lg-3 {
+    padding-left: 10px;
+    padding-right: 10px;
   }
 }

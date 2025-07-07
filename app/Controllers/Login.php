@@ -29,9 +29,14 @@ class Login  extends BaseController
                 case 1: 
                     return redirect()->to('/usuarios');// se redirecciona a la ruta: /empleados
                 case 2: 
-                    return redirect()->to('/secretaria');
+                    return redirect()->to('/pagina-construccion');
                 case 3: 
-                    return redirect()->to('/vendedor');
+                    return redirect()->to('/pagina-construccion');
+                case 4: 
+                    return redirect()->to('/adopcion');
+                case 5: 
+                    return redirect()->to('/afiliados');
+                
                 default:
                     return redirect()->to('login');
             }

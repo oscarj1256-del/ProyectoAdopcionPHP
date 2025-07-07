@@ -88,8 +88,8 @@
                     </div>
 
                     <div class="text-center mt-4">
-                        <button class="btn btn-success w-100">Donar
-                            Ahora</button>
+                        <a href="<?= base_url('/pagina-construccion'); ?>" class="btn btn-success w-100">Donar
+                            Ahora</a>
                     </div>
                 </div>
             </div>

@@ -29,8 +29,25 @@
                         <li class="nav-item"><a class="nav-link" href="<?= base_url('/afiliados') ?>">Afiliados</a></li>
                         <li class="nav-item"><a class="nav-link" href="<?= base_url('/donaciones') ?>">Donaciones</a></li>
                         <li class="nav-item"><a class="nav-link" href="<?= base_url('/contacto') ?>">Contacto</a></li>
-                        <li class="nav-item"><a href="<?= base_url('login') ?>"><button class="btn btn-light mx-2">Iniciar Sesión</button></a></li>
-                        <li class="nav-item"><a href="<?= base_url('registrar') ?>" class="btn btn-secondary btn-dark">Registrarse</a></li>
+                        <?php if (session()->get('perfil') == 1): ?>
+                            <li class="nav-item">
+                                <a class="nav-link" href="<?= base_url('/usuarios') ?>">Gestión Usuarios</a>
+                            </li>
+                        <?php endif; ?>
+
+                        <?php if (session()->has('usuario')): ?>
+                            <!-- Mostrar botón de cerrar sesión si hay un usuario logueado -->
+                            <li class="nav-item">
+                                <form action="<?= base_url('logout') ?>" method="get">
+                                    <button class="btn btn-danger mx-2" type="submit">Cerrar Sesión</button>
+                                </form>
+                            </li>
+                        <?php else: ?>
+                            <!-- Mostrar login y registro si NO hay sesión activa -->
+                            <li class="nav-item"><a href="<?= base_url('login') ?>"><button class="btn btn-light mx-2">Iniciar Sesión</button></a></li>
+                            <li class="nav-item"><a href="<?= base_url('registrar') ?>" class="btn btn-secondary btn-dark">Registrarse</a></li>
+                        <?php endif; ?>
+
                     </ul>
                 </div>
                 <a class="navbar-brand" href="<?= base_url('/') ?>">

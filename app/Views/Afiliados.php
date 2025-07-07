@@ -3,6 +3,8 @@
 </head>
 
 <?= $this->extend('Template/layout') ?>
+<?php $noAutorizado = !in_array((int)session()->get('perfil'), [1, 5]); ?>
+
 <?= $this->section('contenido') ?>
 <section>
     <div class="container">
@@ -130,4 +132,42 @@
         form.reset();
     });
 </script>
+
+<!-- Modal de advertencia -->
+<!-- Modal de advertencia -->
+<div class="modal fade" id="accesoModal" tabindex="-1" aria-labelledby="accesoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center">
+            <div class="modal-header bg-warning text-dark justify-content-center">
+                <h5 class="modal-title" id="accesoModalLabel">
+                    <i class="fas fa-exclamation-triangle me-2"></i>
+                    Acceso restringido
+                </h5>
+            </div>
+            <div class="modal-body">
+                <p class="mb-0">
+                    Esta sección es exclusiva para usuarios afiliados. <br>
+                    Serás redirigido a la página de <strong>Donaciones</strong>.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<?php if ($noAutorizado): ?>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const modal = new bootstrap.Modal(document.getElementById('accesoModal'));
+        modal.show();
+
+        // Redirige después de 3 segundos
+        setTimeout(() => {
+            window.location.href = "<?= base_url('donaciones') ?>";
+        }, 3000);
+    });
+</script>
+<?php endif; ?>
+
+
 <?= $this->endSection() ?>
