@@ -37,9 +37,9 @@ public function procesarAdopcion($id)
 {
     $rol = session()->get('perfil'); // 'perfil' es como lo guardas en sesión en Login.php
 
-    if ($rol != 4) {
-        return redirect()->to('/login'); // No logueado o no tiene permiso
-    }
+    if (!in_array($rol, [4, 5])) {
+    return redirect()->to('/login'); // No tiene permiso
+}
 
     // Más adelante aquí iría la lógica del formulario
     return redirect()->to('/pagina-construccion');

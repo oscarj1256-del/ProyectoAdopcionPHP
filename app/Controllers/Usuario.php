@@ -37,7 +37,7 @@ class Usuario extends BaseController
     public function editar($id)
     {
         $model = new UsuarioModel();
-        $data = $model->find($id); 
+        $data = $model->find($id);
         return view('Usuario/editar', ['usuarios' => $data]);
     }
 
@@ -53,8 +53,11 @@ class Usuario extends BaseController
     {
         $model = new UsuarioModel();
         $data = $this->request->getPost();
+        unset($data['_method']); 
+        $model->update($id, $data);
         return redirect()->to('/usuarios')->with('success', 'Usuario actualizado correctamente');
     }
+
 
 
     public function eliminar($id)
@@ -63,23 +66,21 @@ class Usuario extends BaseController
         $model->delete($id);
         return redirect()->to('/usuarios');
     }
+    // public function AdministradorRefugio()
+    // {
+    //     if (!session()->has('usuario') || session('perfil') != 2) {
+    //         return redirect()->to('/login');
+    //     }
+    //     return View('paginas/secretaria');
+    // }
 
-
-    public function secretaria()
-    {
-        if (!session()->has('usuario') || session('perfil') != 2) {
-            return redirect()->to('/login');
-        }
-        return View('paginas/secretaria');
-    }
-
-    public function vendedor()
-    {
-        if (!session()->has('usuario') || session('perfil') != 3) {
-            return redirect()->to('/login');
-        }
-        return View('paginas/vendedor');
-    }
+    // public function Veterinario()
+    // {
+    //     if (!session()->has('usuario') || session('perfil') != 3) {
+    //         return redirect()->to('/login');
+    //     }
+    //     return View('paginas/veterinario');
+    // }
 
     public function exportarExcel()
     {
@@ -118,8 +119,4 @@ class Usuario extends BaseController
         $writer->save('php://output');
         exit;
     }
-
-    
 }
-
-

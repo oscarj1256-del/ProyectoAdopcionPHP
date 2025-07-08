@@ -22,7 +22,7 @@
             <!-- Tarjeta afiliado 1 -->
             <div class="col-md-4">
                 <div class="card afiliado-card h-100 shadow-sm">
-                    <img src="Imagenes/veterinaria.png" class="card-img-top" alt="Veterinaria Salud Animal" />
+                    <img src="<?= base_url('imagenes/veterinaria.png') ?>" class="card-img-top" alt="Veterinaria Salud Animal" />
                     <div class="card-body">
                         <h5 class="card-title">Veterinaria Salud Animal</h5>
                         <p class="card-text">
@@ -36,7 +36,7 @@
             <!-- Tarjeta afiliado 2 -->
             <div class="col-md-4">
                 <div class="card afiliado-card h-100 shadow-sm">
-                    <img src="Imagenes/sale-comida.jpg" class="card-img-top" alt="Tienda Amigos Peludos" />
+                    <img src="<?= base_url('imagenes/sale-comida.jpg') ?>" class="card-img-top" alt="Tienda Amigos Peludos" />
                     <div class="card-body">
                         <h5 class="card-title">Tienda Amigos Peludos</h5>
                         <p class="card-text">
@@ -50,7 +50,7 @@
             <!-- Tarjeta afiliado 3 -->
             <div class="col-md-4">
                 <div class="card afiliado-card h-100 shadow-sm">
-                    <img src="Imagenes/refugio.png" class="card-img-top" alt="Refugio Patitas Felices" />
+                    <img src="<?= base_url('imagenes/refugio.png') ?>" class="card-img-top" alt="Refugio Patitas Felices" />
                     <div class="card-body">
                         <h5 class="card-title">Refugio Patitas Felices</h5>
                         <p class="card-text">

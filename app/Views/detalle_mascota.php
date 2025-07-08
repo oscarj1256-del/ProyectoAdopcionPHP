@@ -33,7 +33,9 @@
 
                 <div class="mt-4 d-flex justify-content-between">
                     <a href="<?= base_url('/adopcion') ?>" class="btn btn-secondary">← Volver al listado</a>
-                    <a href="<?= base_url('/adoptar/' . $mascota['ID_MASCOTA']) ?>" class="btn btn-danger">Adoptar</a>
+                    <a href="<?= base_url('formulario-adopcion/' . $mascota['ID_MASCOTA']) ?>" class="btn btn-primary">
+                        Adoptar
+                    </a>
                 </div>
             </div>
         </div>

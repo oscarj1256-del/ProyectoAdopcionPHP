@@ -10,7 +10,7 @@
 
 <body>
     <h1>¡Guau! Estamos trabajando 🛠️</h1>
-    <img src="Imagenes/catCostruccion.png" alt="Mascota construyendo" class="mascota-img" />
+    <img src="<?= base_url('imagenes/catCostruccion.png') ?>" alt="Mascota construyendo" class="mascota-img" />
     <p>Tu sitio estará lleno de ladridos, ronroneos y diversión pronto.<br>
         ¡Gracias por tu paciencia!</p>
 <a href="https://instagram.com" class="boton" target="_blank">Síguenos en Instagram</a>

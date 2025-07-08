@@ -29,3 +29,6 @@ $routes-> get('/logout','Login::salir');
 $routes->get('/pagina-construccion', 'PaginaConstruccion::index');
 $routes->get('mascota/(:num)', 'Adopcion::detalle/$1');
 $routes->get('/adoptar/(:num)', 'Adopcion::procesarAdopcion/$1');
+$routes->get('formulario-adopcion/(:num)', 'FormularioAdopcion::index/$1');
+$routes->post('/formulario-adopcion/guardar', 'FormularioAdopcion::guardar');
+

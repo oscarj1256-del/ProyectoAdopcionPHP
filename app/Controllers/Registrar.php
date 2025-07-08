@@ -32,7 +32,7 @@ class Registrar extends BaseController
         'APELLIDO_USUARIO'    => $this->request->getPost('apellidos'),
         'DOCUMENTO_USUARIO'   => $documento,
         'EMAIL_USUARIO'       => $email,
-        'PASSWORD_USUARIO'    => $this->request->getPost('password'), //contrasena encriptada
+        'PASSWORD_USUARIO' => password_hash($this->request->getPost('password'), PASSWORD_DEFAULT),
         'DIRECCION_USUARIO'   => $this->request->getPost('direccion'),
         'TELEFONO_USUARIO'    => $this->request->getPost('celular'),
         'Rol_ID_ROL'          => 4, // Rol adoptante por defecto
